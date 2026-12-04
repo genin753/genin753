@@ -1,7 +1,7 @@
 # Hi, I'm Sota Hirose (廣瀬 颯太)
 
 神戸大学 システム情報学部 システム情報学科 学部2年（2025年入学）。  
-Android（Kotlin / Jetpack Compose）・Flutter・Webフロントエンドを中心に、**「毎日使いたくなるUIと実用性」**を意識した個人開発・チーム開発に取り組んでいます。
+Android（Kotlin / Jetpack Compose）・Flutter・Webフロントエンドを中心に、<strong>「毎日使いたくなるUIと実用性」</strong>を意識した個人開発・チーム開発に取り組んでいます。
 
 - **Portfolio**: https://sota-hirose-portfolio.vercel.app/
 - **CV**: https://sota-hirose-portfolio.vercel.app/cv/
